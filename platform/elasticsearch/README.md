@@ -1,6 +1,6 @@
 # platform/elasticsearch — INF-12
 
-Bitnami Elasticsearch Helm chart pinned for Atlas, with two index templates
+Bitnami Elasticsearch Helm chart pinned for Document Research Agents, with two index templates
 applied post-install:
 
 - `atlas-doc-corpus-*` — BM25 document retrieval (hybrid search with Qdrant)
@@ -24,7 +24,7 @@ Paired with Qdrant `doc_chunks` for hybrid retrieval (atlas-docs/03 §6.1).
 | Field | Type | Notes |
 |-------|------|-------|
 | `source_id` | keyword | Pre-filter by source document |
-| `doc_id` | keyword | Atlas document record ID |
+| `doc_id` | keyword | Document record ID |
 | `chunk_idx` | integer | Chunk position within doc |
 | `text` | text (English analyzer) | BM25 scored field |
 | `indexed_at` | date | Ingest timestamp |

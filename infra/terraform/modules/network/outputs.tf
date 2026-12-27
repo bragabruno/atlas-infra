@@ -7,12 +7,12 @@
 ###############################################################################
 
 output "vnet_id" {
-  description = "Resource ID of the Atlas Virtual Network."
+  description = "Resource ID of the Document Research Virtual Network."
   value       = azurerm_virtual_network.this.id
 }
 
 output "vnet_name" {
-  description = "Name of the Atlas Virtual Network."
+  description = "Name of the Document Research Virtual Network."
   value       = azurerm_virtual_network.this.name
 }
 

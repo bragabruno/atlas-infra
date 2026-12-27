@@ -1,7 +1,7 @@
 # ---------------------------------------------------------------------------
 # atlas-infra/skaffold.yaml — INF-15
 #
-# Umbrella Skaffold config for the Atlas polyrepo dev loop.
+# Umbrella Skaffold config for the Document Research polyrepo dev loop.
 # Chosen tool: Skaffold (ADR-019) — Helm-native, declarative, mirrors the
 # Argo Rollouts/Helm CD path exactly.
 #

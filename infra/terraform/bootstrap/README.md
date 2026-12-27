@@ -1,7 +1,7 @@
 # Bootstrap — Terraform State Backend (INF-3)
 
 This module is a **one-time, operator-run** step that creates the Azure Storage
-resources needed before any other Atlas Terraform module can use a remote backend.
+resources needed before any other Document Research Terraform module can use a remote backend.
 
 It intentionally uses a **local** backend so that it can be applied before the
 remote storage exists (the classic chicken-and-egg problem).

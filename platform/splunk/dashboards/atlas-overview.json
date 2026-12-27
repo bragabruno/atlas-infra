@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "title": "Atlas LLM Gateway — Overview",
+  "title": "Document Research LLM Gateway — Overview",
   "description": "Cost, latency, cache, guardrails, agent loop-depth, and eval score trends. Data from OTel→Splunk (INF-13). POL-4.",
   "layout": {
     "type": "grid",

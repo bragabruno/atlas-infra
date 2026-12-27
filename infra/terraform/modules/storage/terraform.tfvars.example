@@ -16,7 +16,7 @@ blob_versioning_enabled          = true
 blob_delete_retention_days       = 7
 container_delete_retention_days  = 7
 
-# Blob containers — defaults match Atlas README (golden-sets, trace-archive, artifacts)
+# Blob containers — defaults match Document Research README (golden-sets, trace-archive, artifacts)
 blob_containers = {
   golden-sets = {
     access_type           = "private"

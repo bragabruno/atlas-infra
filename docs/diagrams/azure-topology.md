@@ -1,6 +1,6 @@
 # Azure Resource Topology
 
-Atlas Azure infrastructure — resource groups, networking, compute, data, and identity layers, and how pods reach external services.
+Document Research Azure infrastructure — resource groups, networking, compute, data, and identity layers, and how pods reach external services.
 
 ```mermaid
 flowchart TD

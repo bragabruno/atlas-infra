@@ -26,7 +26,7 @@ variable "oidc_issuer_url" {
 }
 
 variable "kubernetes_namespace" {
-  description = "Default Kubernetes namespace where Atlas services run. Used to construct the federated subject claim (system:serviceaccount:<namespace>:<service>)."
+  description = "Default Kubernetes namespace where Document Research services run. Used to construct the federated subject claim (system:serviceaccount:<namespace>:<service>)."
   type        = string
   default     = "atlas"
 }
@@ -49,7 +49,7 @@ variable "kubernetes_namespace" {
 
 variable "services" {
   description = <<-EOT
-    Map of Atlas services to their managed identity + role assignment configuration.
+    Map of Document Research services to their managed identity + role assignment configuration.
 
     Keys   — service name (used as identity suffix and K8s ServiceAccount name).
     Values — object with:

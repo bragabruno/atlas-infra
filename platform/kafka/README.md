@@ -1,6 +1,6 @@
 # platform/kafka — INF-11
 
-Strimzi operator + KafkaTopic manifests for Atlas. Covers both deployment paths:
+Strimzi operator + KafkaTopic manifests for Document Research Agents. Covers both deployment paths:
 
 | Environment | Recommended | Notes |
 |-------------|-------------|-------|

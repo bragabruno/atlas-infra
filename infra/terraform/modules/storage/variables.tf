@@ -22,7 +22,7 @@ variable "subnet_workload_id" {
 }
 
 variable "vnet_id" {
-  description = "Resource ID of the Atlas Virtual Network (from network module output vnet_id). Used for the ACR private DNS zone VNet link."
+  description = "Resource ID of the Document Research Virtual Network (from network module output vnet_id). Used for the ACR private DNS zone VNet link."
   type        = string
 }
 
@@ -56,7 +56,7 @@ variable "storage_account_replication_type" {
 }
 
 variable "storage_account_tier" {
-  description = "Performance tier. 'Standard' for Atlas blob workloads."
+  description = "Performance tier. 'Standard' for Document Research blob workloads."
   type        = string
   default     = "Standard"
 
@@ -97,7 +97,7 @@ variable "container_delete_retention_days" {
 # ---------------------------------------------------------------------------
 # Blob containers
 #
-# Atlas containers (from README):
+# Document Research containers (from README):
 #   golden-sets   — curated evaluation datasets (read-heavy; eval-runner reads, ingestion writes)
 #   trace-archive — long-term trace storage (write-heavy; append pattern; cold after 90 d)
 #   artifacts     — model artefacts, reports, outputs (mixed read/write)
@@ -108,7 +108,7 @@ variable "blob_containers" {
     Map of blob container names to their configuration.
     Keys   — container name.
     Values — object with:
-      access_type          — 'private' (all Atlas containers are private)
+      access_type          — 'private' (all Document Research containers are private)
       lifecycle_tier_days  — days until blobs are tiered to Cool storage (0 = disabled)
       lifecycle_delete_days — days until blobs are deleted (0 = disabled)
   EOT
@@ -165,7 +165,7 @@ variable "acr_sku" {
 }
 
 variable "acr_admin_enabled" {
-  description = "Enable the ACR admin user. Must remain false for Atlas — authentication is via managed identity / Workload Identity."
+  description = "Enable the ACR admin user. Must remain false for Document Research Agents — authentication is via managed identity / Workload Identity."
   type        = bool
   default     = false
 }

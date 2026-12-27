@@ -1,7 +1,7 @@
 # platform/qdrant — INF-10
 
 Wrapper Helm chart that pins the upstream Qdrant chart and bootstraps the two
-collections required by Atlas (atlas-docs/03 §3).
+collections required by Document Research Agents (atlas-docs/03 §3).
 
 ## Chart version
 

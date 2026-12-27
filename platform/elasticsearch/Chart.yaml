@@ -1,6 +1,6 @@
 apiVersion: v2
 name: atlas-elasticsearch
-description: Atlas platform – Elasticsearch for BM25 document retrieval and log indexing
+description: Document Research platform – Elasticsearch for BM25 document retrieval and log indexing
 type: application
 version: 0.1.0
 appVersion: "9.1.2"

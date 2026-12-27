@@ -1,7 +1,7 @@
 ###############################################################################
 # INF-16 — Cost Controls: Scale-to-Zero CronJob
 #
-# Scales the AKS workload node pool and Atlas Deployments to zero replicas
+# Scales the AKS workload node pool and Document Research Deployments to zero replicas
 # outside business hours, then restores them in the morning.
 #
 # Schedule (CEST / UTC+2):

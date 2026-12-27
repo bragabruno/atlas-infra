@@ -1,7 +1,7 @@
 # ---------------------------------------------------------------------------
 # atlas-infra/Makefile
 #
-# Convenience targets for the Atlas dev and platform ops workflow.
+# Convenience targets for the Document Research dev and platform ops workflow.
 # All targets require: kubectl, helm, az CLI, and (for dev loop) skaffold.
 #
 # Environment variables:
@@ -215,7 +215,7 @@ tf-destroy:
 #   1. terraform apply  — provision all Azure resources (network → aks →
 #                          identity → secrets/data/storage)
 #   2. platform-up      — install Qdrant, Kafka, ES, OTel Collector, MLflow
-#   3. cloud-up         — deploy Atlas service images via Skaffold + Helm
+#   3. cloud-up         — deploy Document Research service images via Skaffold + Helm
 #
 # Prerequisites:
 #   - az login (or OIDC env vars set)
@@ -228,7 +228,7 @@ tf-destroy:
 # ---------------------------------------------------------------------------
 full-up: tf-apply context-check platform-up cloud-up
 	@echo ""
-	@echo "Atlas $(ENV) is up."
+	@echo "Document Research $(ENV) is up."
 	@echo "  Namespace : $(NAMESPACE)"
 	@echo "  Context   : $(KUBE_CTX)"
 	@echo ""
@@ -241,7 +241,7 @@ full-up: tf-apply context-check platform-up cloud-up
 #   make full-down ENV=dev
 # ---------------------------------------------------------------------------
 full-down: context-check cloud-down platform-down
-	@echo "Atlas $(ENV) services and platform charts removed."
+	@echo "Document Research $(ENV) services and platform charts removed."
 	@echo "Azure resources are still running (run 'make destroy ENV=$(ENV)' to remove them)."
 
 # ---------------------------------------------------------------------------
@@ -255,14 +255,14 @@ full-down: context-check cloud-down platform-down
 #   make destroy ENV=dev
 # ---------------------------------------------------------------------------
 destroy: context-check cloud-down platform-down tf-destroy
-	@echo "Atlas $(ENV) fully destroyed (Terraform state preserved)."
+	@echo "Document Research $(ENV) fully destroyed (Terraform state preserved)."
 
 # ===========================================================================
 # Service / platform deployment targets (pre-existing INF-15, unchanged)
 # ===========================================================================
 
 # ---------------------------------------------------------------------------
-# cloud-up — deploy all Atlas services from published ACR images.
+# cloud-up — deploy all Document Research services from published ACR images.
 #            No local build. Equivalent to skaffold run without file-watching.
 #            atlas-docs/04 §4.3: "make cloud-up ENV=dev deploys all services
 #            from published ACR images without a local build."
@@ -275,7 +275,7 @@ cloud-up: context-check
 	@echo "All services deployed to $(NAMESPACE)."
 
 # ---------------------------------------------------------------------------
-# cloud-down — tear down all Atlas service releases
+# cloud-down — tear down all Document Research service releases
 # ---------------------------------------------------------------------------
 cloud-down: context-check
 	skaffold delete \

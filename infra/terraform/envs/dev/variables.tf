@@ -40,7 +40,7 @@ variable "vnet_name" {
 }
 
 variable "vnet_address_space" {
-  description = "CIDR block(s) for the VNet. Atlas plan: 10.0.0.0/16."
+  description = "CIDR block(s) for the VNet. Document Research plan: 10.0.0.0/16."
   type        = list(string)
   default     = ["10.0.0.0/16"]
 }
@@ -135,14 +135,14 @@ variable "api_server_authorized_ip_ranges" {
 # ---------------------------------------------------------------------------
 
 variable "kubernetes_namespace" {
-  description = "Kubernetes namespace where Atlas services run."
+  description = "Kubernetes namespace where Document Research services run."
   type        = string
   default     = "atlas-dev"
 }
 
 variable "services" {
   description = <<-EOT
-    Map of Atlas services to their managed identity + role assignment config.
+    Map of Document Research services to their managed identity + role assignment config.
     Passed directly to the identity module.  See identity/variables.tf for schema.
   EOT
   type = map(object({

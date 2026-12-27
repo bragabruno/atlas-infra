@@ -19,7 +19,7 @@
 
 mlflow:
   # ---------------------------------------------------------------------------
-  # Replica count — single pod sufficient for Atlas scale (eval + Gate 2 only)
+  # Replica count — single pod sufficient for Document Research scale (eval + Gate 2 only)
   # ---------------------------------------------------------------------------
   replicaCount: 1
 

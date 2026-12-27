@@ -1,6 +1,6 @@
 {{- /*
   atlas-qdrant-init Job
-  Creates the two Qdrant collections required by Atlas on first install.
+  Creates the two Qdrant collections required by Document Research Agents on first install.
 
   Collections (from atlas-docs/03 §3):
     doc_chunks      — dense vector index for document retrieval

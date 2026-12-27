@@ -8,9 +8,9 @@
 #
 # CIDR Plan (see also variables.tf for full rationale):
 #
-#   VNet:      10.0.0.0/16   — full Atlas address space
+#   VNet:      10.0.0.0/16   — full Document Research address space
 #   system:    10.0.0.0/22   — AKS system node pool (kube-system workloads)
-#   workload:  10.0.4.0/22   — AKS workload node pool (Atlas services)
+#   workload:  10.0.4.0/22   — AKS workload node pool (Document Research services)
 #   data:      10.0.8.0/24   — PostgreSQL Flexible Server + Redis private
 #                               endpoints; kept small, no pods here
 #

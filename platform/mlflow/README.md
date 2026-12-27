@@ -1,6 +1,6 @@
 # platform/mlflow — INF-14
 
-MLflow tracking server for Atlas eval runs, prompt-version experiments,
+MLflow tracking server for Document Research eval runs, prompt-version experiments,
 and Gate 2 baseline comparisons (atlas-docs/04 §6.3, ADR-008).
 
 ```

@@ -1,6 +1,6 @@
-# atlas-infra
+# Document Research Infrastructure
 
-Terraform infrastructure for **Atlas** on Azure. All resources are managed via the `azurerm` provider (pinned version). No secrets in code or images — ever.
+Terraform infrastructure for **Document Research Agents** on Azure. All resources are managed via the `azurerm` provider (pinned version). No secrets in code or images — ever.
 
 ---
 
@@ -76,7 +76,7 @@ CI authenticates to Azure via **OIDC federated credentials** — no long-lived s
 
 ## Workload Identity + Key Vault CSI Model
 
-Atlas enforces **zero secrets in code or container images** (NFR2).
+The platform enforces **zero secrets in code or container images** (NFR2).
 
 ```
 Pod (K8s ServiceAccount)
@@ -141,7 +141,7 @@ The umbrella inner-loop tool is **Skaffold** — Helm-native and declarative, pa
 
 ## Related
 
-- Atlas mono-repo: `../atlas-docs` (architecture decisions, ADRs, runbooks)
+- Documentation repo: `../atlas-docs` (architecture decisions, ADRs, runbooks)
 - [Azure Workload Identity docs](https://azure.github.io/azure-workload-identity/docs/)
 - [Secrets Store CSI Driver](https://secrets-store-csi-driver.sigs.k8s.io/)
 - [AKS OIDC Issuer](https://learn.microsoft.com/en-us/azure/aks/use-oidc-issuer)

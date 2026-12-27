@@ -26,7 +26,7 @@ variable "key_vault_name" {
 }
 
 variable "key_vault_sku_name" {
-  description = "SKU tier for the Key Vault. 'standard' is sufficient for Atlas dev."
+  description = "SKU tier for the Key Vault. 'standard' is sufficient for the dev environment."
   type        = string
   default     = "standard"
 
@@ -72,7 +72,7 @@ variable "subnet_data_id" {
 }
 
 variable "vnet_id" {
-  description = "Resource ID of the Atlas Virtual Network (from network module output vnet_id). Used for the private DNS zone VNet link."
+  description = "Resource ID of the Document Research Virtual Network (from network module output vnet_id). Used for the private DNS zone VNet link."
   type        = string
 }
 
@@ -102,7 +102,7 @@ variable "secret_names" {
 # ---------------------------------------------------------------------------
 
 variable "kubernetes_namespace" {
-  description = "Kubernetes namespace used in the SecretProviderClass template. Must match the namespace where Atlas services are deployed."
+  description = "Kubernetes namespace used in the SecretProviderClass template. Must match the namespace where Document Research services are deployed."
   type        = string
   default     = "atlas"
 }

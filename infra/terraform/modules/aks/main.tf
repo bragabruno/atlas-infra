@@ -92,7 +92,7 @@ resource "azurerm_kubernetes_cluster" "this" {
   #
   # only_critical_addons_enabled: Taints this pool so that only kube-system
   # (CoreDNS, metrics-server, CSI drivers, etc.) pods land here.
-  # Atlas workloads run exclusively on the workload pool.
+  # Document Research workloads run exclusively on the workload pool.
   # -------------------------------------------------------------------------
   default_node_pool {
     name    = var.system_node_pool_name
@@ -129,7 +129,7 @@ resource "azurerm_kubernetes_cluster" "this" {
 
   # Key Vault Secrets Provider (Secrets Store CSI Driver)
   # secret_rotation_enabled: poll Key Vault for secret version changes so pods
-  # pick up rotated secrets without redeployment (Atlas NFR2 requirement).
+  # pick up rotated secrets without redeployment (Document Research NFR2 requirement).
   key_vault_secrets_provider {
     secret_rotation_enabled  = true
     secret_rotation_interval = "2m"
@@ -181,7 +181,7 @@ resource "azurerm_kubernetes_cluster_node_pool" "workload" {
   # Minimum 50 pods/node (CKV_AZURE_168).
   max_pods = var.node_pool_max_pods
 
-  # Node labels/taints: none by default — Atlas services tolerate the pool
+  # Node labels/taints: none by default — Document Research services tolerate the pool
   # via namespace-scoped network policy, not taints.
 
   tags = var.tags

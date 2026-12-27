@@ -70,7 +70,7 @@ output "redis_hostname" {
 }
 
 output "redis_ssl_port" {
-  description = "TLS port for Redis connections (always 6380 for Atlas)."
+  description = "TLS port for Redis connections (always 6380 for Document Research Agents)."
   value       = azurerm_redis_cache.this.ssl_port
 }
 

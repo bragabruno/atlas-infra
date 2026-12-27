@@ -1,6 +1,6 @@
-# Atlas optional local OFFLINE dev loop (ADR-023).
+# Document Research optional local OFFLINE dev loop (ADR-023).
 #
-# Free local equivalents for every paid service, so Atlas runs end-to-end on a
+# Free local equivalents for every paid service, so everything runs end-to-end on a
 # laptop at zero cloud cost. Image tags are pinned and clear the 14-day
 # supply-chain floor (atlas-docs/02 §2); full mapping + caveats in
 # atlas-docs/research/local-mock-stack.md.
@@ -94,7 +94,7 @@ services:
     volumes: ["azurite-data:/data"]
 
   # Key Vault test double — published amd64-only, so it runs under emulation on
-  # Apple Silicon. No Atlas service consumes it (the dev gateway runs model=mock
+  # Apple Silicon. No Document Research service consumes it (the dev gateway runs model=mock
   # with no provider keys), so it's gated behind the `parity` profile and is NOT
   # started by `up`. Run it explicitly with `--profile parity` if ever needed.
   lowkey-vault:
@@ -121,7 +121,7 @@ services:
     ports: ["5080:5080", "5081:5081"]
     volumes: ["o2-data:/data"]
 
-  # ─── Atlas services — built from sibling repos ───────────────────────────
+  # ─── Document Research services — built from sibling repos ───────────────────────────
   gateway:
     build:
       context: ../../atlas-gateway

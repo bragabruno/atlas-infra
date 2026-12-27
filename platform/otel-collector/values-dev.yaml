@@ -11,7 +11,7 @@
 #   /mnt/secrets/splunk-hec-token      (token — write-only)
 #
 # OTEL_SEMCONV_STABILITY_OPT_IN=gen_ai_latest_experimental must also be set
-# on every Atlas service pod (not the collector itself) to emit GenAI
+# on every Document Research service pod (not the collector itself) to emit GenAI
 # semantic convention span attributes (gen_ai.*). It is listed here as a
 # reference and applied in each service's values file.
 # ---------------------------------------------------------------------------

@@ -1,7 +1,7 @@
 # platform/otel-collector — INF-13
 
 Wrapper chart deploying two OpenTelemetry Collector instances (aliased from the
-same upstream chart) that form the Atlas observability pipeline
+same upstream chart) that form the Document Research observability pipeline
 (atlas-docs/04 §6.1):
 
 ```
@@ -28,7 +28,7 @@ Verified ≥ 14 days before the 2026-05-24 dependency floor.
 
 `OTEL_SEMCONV_STABILITY_OPT_IN=gen_ai_latest_experimental` enables the
 `gen_ai.*` span attribute namespace (per-model token counts, latency, finish
-reasons, prompt template IDs). This env var must be set on **every Atlas
+reasons, prompt template IDs). This env var must be set on **every Document Research
 service pod** — not only on the collector. It is set on the collector itself
 so its internal telemetry also adopts the latest convention.
 
@@ -37,7 +37,7 @@ See atlas-docs/04 §6.2 for the full attribute table.
 ## Splunk endpoint — Key Vault reference (no secrets in values)
 
 Splunk credentials follow the same Key Vault CSI model used by every other
-Atlas service (atlas-docs/04 §3 + README root §Workload Identity):
+Document Research service (atlas-docs/04 §3 + README root §Workload Identity):
 
 ```
 mi-atlas-otel-collector (Managed Identity)

@@ -4,7 +4,7 @@
 
     1. atlas-doc-corpus   — BM25 document index (used by atlas-mcp-doc-search for
                             hybrid retrieval alongside Qdrant dense vectors).
-    2. atlas-logs         — Structured log index (Atlas service logs forwarded by
+    2. atlas-logs         — Structured log index (Document Research service logs forwarded by
                             OTel Collector; see atlas-docs/04 §6).
 
   The Job is idempotent: PUT index template is a create-or-replace operation.
@@ -73,7 +73,7 @@ spec:
               # Field mapping:
               #   text       — analyzed English text (BM25 scoring)
               #   source_id  — keyword filter for pre-filtering by source document
-              #   doc_id     — keyword identifier of the Atlas document record
+              #   doc_id     — keyword identifier of the document record
               #   chunk_idx  — integer position of chunk within source document
               #
               # Similarity: BM25 (default in ES 8+). No vector field here —
@@ -126,7 +126,7 @@ spec:
               # ----------------------------------------------------------------
               # 2. atlas-logs — Structured log index
               #
-              # Purpose: store Atlas service logs forwarded by the OTel Collector
+              # Purpose: store Document Research service logs forwarded by the OTel Collector
               #   log receiver (atlas-docs/04 §6.5).
               #
               # Fields mirror OpenTelemetry log data model:

@@ -43,7 +43,7 @@ resource "azurerm_postgresql_flexible_server" "this" {
   zone = "1"
 
   # Administrator credentials — used only for initial setup / emergency break-glass.
-  # Atlas services authenticate via Entra ID managed identity; no password is
+  # Document Research services authenticate via Entra ID managed identity; no password is
   # surfaced in any outputs from this module.
   administrator_login    = var.pg_admin_username
   administrator_password = random_password.pg_admin.result
@@ -55,7 +55,7 @@ resource "azurerm_postgresql_flexible_server" "this" {
   public_network_access_enabled = false
 
   # Microsoft Entra authentication — allows managed identities to authenticate
-  # without passwords (Atlas NFR2: no plaintext credentials at runtime)
+  # without passwords (Document Research NFR2: no plaintext credentials at runtime)
   authentication {
     active_directory_auth_enabled = true
     password_auth_enabled         = true # required while pg_admin exists; disable after migration
