@@ -1,5 +1,5 @@
 {{- /*
-  Atlas KafkaTopic manifests (atlas-docs/03 §4)
+  Document Research KafkaTopic manifests (atlas-docs/03 §4)
 
   Topics:
     atlas.calls.v1          — billing events; 30-day retention (audit requirement)

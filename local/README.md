@@ -1,7 +1,7 @@
 # Local Offline Dev Loop (docker-compose)
 
 Optional, zero-cost, offline dev loop per [ADR-023](../../atlas-docs/02-tech-stack-and-adrs.md).
-It runs Atlas against **free local equivalents** of the paid services instead of
+It runs Document Research Agents against **free local equivalents** of the paid services instead of
 live Azure. The AKS dev loop ([§4.3](../../atlas-docs/04-infra-cicd-observability.md))
 remains the default and the source of truth for infrastructure/security validation.
 

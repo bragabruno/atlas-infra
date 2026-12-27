@@ -1,6 +1,6 @@
 apiVersion: v2
 name: atlas-qdrant
-description: Atlas platform – Qdrant vector store (wrapper chart pinning upstream)
+description: Document Research platform – Qdrant vector store (wrapper chart pinning upstream)
 type: application
 version: 0.1.0
 appVersion: "v1.18.0"

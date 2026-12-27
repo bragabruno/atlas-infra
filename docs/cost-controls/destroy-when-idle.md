@@ -1,6 +1,6 @@
 # Destroy-When-Idle Runbook
 
-**Scope:** Atlas dev environment (`ENV=dev`)
+**Scope:** Document Research dev environment (`ENV=dev`)
 **Goal:** Eliminate all Azure compute costs when the dev cluster is not in use.
 **Prerequisite:** `terraform.tfvars` populated; remote state backend accessible.
 

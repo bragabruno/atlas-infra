@@ -1,7 +1,7 @@
 apiVersion: v2
 name: atlas-otel-collector
 description: |
-  Atlas platform – OpenTelemetry Collector (DaemonSet + Deployment) exporting
+  Document Research platform – OpenTelemetry Collector (DaemonSet + Deployment) exporting
   traces, metrics, and logs to Splunk via OTLP and HEC.
   GenAI semantic conventions enabled (OTEL_SEMCONV_STABILITY_OPT_IN).
   Splunk endpoint is supplied via Key Vault CSI mount — no secrets in values.

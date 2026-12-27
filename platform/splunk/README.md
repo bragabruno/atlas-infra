@@ -1,4 +1,4 @@
-# Atlas Splunk Dashboards (POL-4)
+# Document Research Splunk Dashboards (POL-4)
 
 Versioned Splunk Dashboard Studio definitions. Import via the Splunk UI
 (**Dashboards → Create New Dashboard → Import JSON**) or via the REST API.
@@ -7,7 +7,7 @@ Versioned Splunk Dashboard Studio definitions. Import via the Splunk UI
 
 | File | Title | Panels |
 |------|-------|--------|
-| `dashboards/atlas-overview.json` | Atlas LLM Gateway — Overview | Cost per model/app/day; p50/p95/p99 latency by route; semantic cache hit rate; guardrail trigger rates; agent loop-depth; eval score trends |
+| `dashboards/atlas-overview.json` | Document Research LLM Gateway — Overview | Cost per model/app/day; p50/p95/p99 latency by route; semantic cache hit rate; guardrail trigger rates; agent loop-depth; eval score trends |
 
 ## Data sources
 

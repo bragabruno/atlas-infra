@@ -1,7 +1,7 @@
 ###############################################################################
 # INF-16 — Dev environment root module
 #
-# Composes all Atlas Terraform modules in dependency order:
+# Composes all Document Research Terraform modules in dependency order:
 #   network → aks → identity → secrets / data / storage
 #
 # Wires outputs between modules so callers never hand-code resource IDs.

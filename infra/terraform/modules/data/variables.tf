@@ -22,7 +22,7 @@ variable "subnet_data_id" {
 }
 
 variable "vnet_id" {
-  description = "Resource ID of the Atlas Virtual Network (from network module output vnet_id). Used for private DNS zone VNet links."
+  description = "Resource ID of the Document Research Virtual Network (from network module output vnet_id). Used for private DNS zone VNet links."
   type        = string
 }
 
@@ -37,7 +37,7 @@ variable "pg_server_name" {
 }
 
 variable "pg_version" {
-  description = "Major PostgreSQL version. Atlas targets 16 (latest LTS)."
+  description = "Major PostgreSQL version. The platform targets 16 (latest LTS)."
   type        = string
   default     = "16"
 
@@ -158,7 +158,7 @@ variable "redis_sku_name" {
 }
 
 variable "redis_non_ssl_port_enabled" {
-  description = "Allow non-TLS connections (port 6379). Must be false for Atlas — all connections use TLS (port 6380)."
+  description = "Allow non-TLS connections (port 6379). Must be false for Document Research Agents — all connections use TLS (port 6380)."
   type        = bool
   default     = false
 }

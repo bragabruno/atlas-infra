@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # build.sh — N/A for this repo: atlas-infra ships Terraform + Helm charts, not a
 # buildable application artifact. Kept for build-system parity (same target set
-# across all Atlas repos); always a clean no-op here.
+# across all Document Research repos); always a clean no-op here.
 set -Eeuo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")/.." || exit 1
 # shellcheck source=scripts/lib/colors.sh

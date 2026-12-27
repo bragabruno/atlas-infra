@@ -13,7 +13,7 @@
 # ---------------------------------------------------------------------------
 
 output "vnet_id" {
-  description = "Resource ID of the Atlas VNet."
+  description = "Resource ID of the Document Research VNet."
   value       = module.network.vnet_id
 }
 

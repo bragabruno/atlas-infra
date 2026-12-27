@@ -32,7 +32,7 @@ strimzi-kafka-operator:
   replicas: 1
 
 # ---------------------------------------------------------------------------
-# Atlas-specific: whether to deploy the Kafka CR (single-node cluster) or
+# Document Research-specific: whether to deploy the Kafka CR (single-node cluster) or
 # use Azure Event Hubs (recommended for dev — zero cluster management).
 #
 # Set deployKafkaCluster=false when using Event Hubs. In that case only the

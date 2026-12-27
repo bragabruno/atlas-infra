@@ -26,7 +26,7 @@ variable "vnet_address_space" {
   description = <<-EOT
     CIDR block(s) for the Virtual Network address space.
 
-    Atlas CIDR plan (documented here for visibility — change only with an ADR):
+    Document Research CIDR plan (documented here for visibility — change only with an ADR):
       VNet:     10.0.0.0/16   (65 536 addresses)
         system:   10.0.0.0/22  (1 024) — AKS system node pool
         workload: 10.0.4.0/22  (1 024) — AKS workload node pool

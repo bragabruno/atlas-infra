@@ -1,7 +1,7 @@
 apiVersion: v2
 name: atlas-kafka
 description: |
-  Atlas platform – Strimzi Kafka operator + KafkaTopic manifests.
+  Document Research platform – Strimzi Kafka operator + KafkaTopic manifests.
   For dev, Azure Event Hubs (Kafka endpoint) is the recommended zero-ops alternative;
   see README for both paths. This chart installs Strimzi for environments that need
   full Kafka semantics (prod) or want a local self-managed cluster.
